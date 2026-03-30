@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "nodemon ",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -16,5 +17,11 @@
   "bugs": {
     "url": "https://github.com/SarawutCoding/NodeJS-UploadFile/issues"
   },
-  "homepage": "https://github.com/SarawutCoding/NodeJS-UploadFile#readme"
+  "homepage": "https://github.com/SarawutCoding/NodeJS-UploadFile#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "nodemon": "^3.1.14"
+  }
 }
